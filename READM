@@ -1,0 +1,13 @@
+# Proyecto Inventario
+Sistema de gestión de inventario - Actividad 4
+## Autores
+- Nombre 1
+- Nombre 2
+## Cómo ejecutar
+Crear la base de datos en MariaDB usando inventario.sql
+Configurar la conexión en config.php
+Abrir index.php en el servidor web
+## Base de datos
+- Nombre: inventario
+- Usuario: estudiante
+- Contraseña: Clave123!
